@@ -89,7 +89,8 @@ const Skills = () => {
     { name: "Python", icon: FaPython, level: 92, color: "#3776AB", category: "languages" },
     { name: "Java", icon: FaCode, level: 88, color: "#ED8B00", category: "languages" },
     { name: "JavaScript", icon: FaJs, level: 85, color: "#F7DF1E", category: "languages" },
-    { name: "React", icon: FaReact, level: 82, color: "#61DAFB", category: "languages" },
+    { name: "TypeScript", icon: SiTypescript, level: 82, color: "#3178C6", category: "languages" },
+    { name: "React", icon: FaReact, level: 84, color: "#61DAFB", category: "languages" },
     { name: "Node.js", icon: FaNodeJs, level: 78, color: "#339933", category: "languages" },
     { name: "C/C++", icon: FaCode, level: 75, color: "#00599C", category: "languages" },
     { name: "SQL", icon: FaDatabase, level: 80, color: "#336791", category: "languages" },
@@ -98,7 +99,9 @@ const Skills = () => {
     { name: "F#", icon: FaCode, level: 72, color: "#378BBA", category: "languages" },
     
     // Frameworks/Tools
-    { name: "FastAPI", icon: FaCode, level: 80, color: "#009688", category: "frameworks" },
+    { name: "FastAPI", icon: FaCode, level: 85, color: "#009688", category: "frameworks" },
+    { name: "REST APIs", icon: FaServer, level: 86, color: "#00FFCC", category: "frameworks" },
+    { name: "AWS", icon: FaAws, level: 78, color: "#FF9900", category: "frameworks" },
     { name: "Streamlit", icon: FaCode, level: 78, color: "#FF4B4B", category: "frameworks" },
     { name: "Vite", icon: FaCode, level: 85, color: "#646CFF", category: "frameworks" },
     { name: "Bootstrap", icon: FaBootstrap, level: 82, color: "#7952B3", category: "frameworks" },
@@ -112,10 +115,11 @@ const Skills = () => {
     { name: "NumPy", icon: SiNumpy, level: 88, color: "#4DABCF", category: "data_ml" },
     { name: "Pandas", icon: SiPandas, level: 90, color: "#E377C2", category: "data_ml" },
     { name: "Scikit-learn", icon: SiScikitlearn, level: 88, color: "#F7931E", category: "data_ml" },
-    { name: "TensorFlow", icon: SiTensorflow, level: 75, color: "#FF6F00", category: "data_ml" },
+    { name: "SciPy", icon: FaBrain, level: 80, color: "#8CAAE6", category: "data_ml" },
+    { name: "TensorFlow", icon: SiTensorflow, level: 78, color: "#FF6F00", category: "data_ml" },
     { name: "Matplotlib", icon: FaChartLine, level: 85, color: "#11557C", category: "data_ml" },
-    { name: "XGBoost", icon: FaCode, level: 78, color: "#FF6600", category: "data_ml" },
-    { name: "LightGBM", icon: FaCode, level: 72, color: "#FF6600", category: "data_ml" },
+    { name: "XGBoost", icon: FaCode, level: 82, color: "#FF6600", category: "data_ml" },
+    { name: "LightGBM", icon: FaCode, level: 80, color: "#FF6600", category: "data_ml" },
     { name: "NLTK", icon: FaCode, level: 75, color: "#FF6B6B", category: "data_ml" },
     { name: "Recharts", icon: FaCode, level: 80, color: "#FF6B6B", category: "data_ml" },
     { name: "TA-Lib", icon: FaCode, level: 65, color: "#FF6B6B", category: "data_ml" },
@@ -305,8 +309,7 @@ const Skills = () => {
               <span className="gradient-text">Continuous Learning</span>
             </h3>
             <p className="text-text-gray leading-relaxed mb-6">
-              I'm constantly exploring new technologies to stay at the forefront of software development. 
-              Currently applying embedded AI at BSH (Bosch Group) while deepening expertise in agentic systems, multi-agent orchestration, and scalable cloud architectures.
+              Following my DAAD RISE internship at BSH (Bosch Group) in Berlin, I'm completing my MS in Computer Science at RIT ('27) while building applied AI systems across telemetry analytics, computer vision, multi-agent orchestration, and scalable cloud architectures.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <motion.div

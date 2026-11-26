@@ -7,7 +7,7 @@ const Projects = () => {
   const [selectedCategory, setSelectedCategory] = useState('all')
   const [showAllCompleted, setShowAllCompleted] = useState(false)
   const [showAllInProgress, setShowAllInProgress] = useState(false)
-  const [starredProjects, setStarredProjects] = useState([8, 5, 1]) // Default starred project IDs
+  const [starredProjects, setStarredProjects] = useState([9, 8, 1]) // Default starred project IDs
   
   const PROJECTS_TO_SHOW = 3
   const MAX_STARRED = 3
@@ -31,6 +31,33 @@ const Projects = () => {
 
   // Completed Projects
   const completedProjects = [
+    {
+      id: 9,
+      title: "SensorLens — Industrial Telemetry Analytics",
+      description: "Domain-agnostic industrial telemetry analytics and sensor diagnostics platform featuring multi-run analysis, channel alignment, five correlation algorithms (Pearson & DTW), and automated ML benchmarking.",
+      longDescription: "Built an industrial telemetry analytics workbench for multi-run sensor exploration, baseline tolerance corridors, and waveform similarity diagnostics. Supports Excel test-run ingestion, asynchronous channel alignment, five correlation and waveform similarity algorithms including Pearson correlation and Dynamic Time Warping (DTW), and automated benchmarking of Random Forest, XGBoost, and LightGBM models with 19/19 passing backend tests.",
+      image: "/api/placeholder/600/400",
+      technologies: ["TypeScript", "React", "FastAPI", "Python", "SciPy", "Scikit-learn", "XGBoost", "LightGBM"],
+      category: "ml",
+      github: "https://github.com/SiD-array/SensorLens",
+      live: "https://sensor-lens.vercel.app/",
+      features: [
+        "Multi-run sensor telemetry exploration",
+        "Five correlation & similarity algorithms (Pearson, DTW)",
+        "Automated Random Forest, XGBoost & LightGBM benchmarking",
+        "Baseline tolerance corridors & channel alignment",
+        "Excel test-run ingestion pipeline"
+      ],
+      icon: FaChartLine,
+      color: "neon-cyan",
+      date: "October 2026",
+      achievements: [
+        "Achieved 19/19 passing backend tests across telemetry and ML benchmarking APIs",
+        "Implemented 5 correlation algorithms including Pearson correlation and Dynamic Time Warping (DTW)",
+        "Automated benchmarking across Random Forest, XGBoost, and LightGBM models",
+        "Deployed interactive React & TypeScript diagnostics workbench on Vercel"
+      ]
+    },
     {
       id: 1,
       title: "RNA-Seq Cancer Biomarker Discovery",

@@ -94,7 +94,7 @@ const Contact = () => {
     {
       icon: FaMapMarkerAlt,
       title: "Location",
-      value: "Berlin, Germany · MS @ RIT",
+      value: "Rochester, NY · MS CS @ RIT '27",
       link: "#",
       color: "neon-cyan"
     }
@@ -248,13 +248,13 @@ const Contact = () => {
               <div className="flex items-center space-x-3 mb-4">
                 <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>
                 <h4 className="text-lg font-semibold text-text-light">
-                  Open to Connect
+                  Open to Opportunities
                 </h4>
               </div>
               <p className="text-text-gray leading-relaxed">
-                Currently a DAAD RISE Professional Scholar at BSH (Bosch Group) in Berlin, working on 
-                embedded AI and intelligent appliance systems. Open to connecting on ML engineering, 
-                agentic AI, and scalable software projects — let's collaborate!
+                MS Computer Science student at RIT ('27) and former AI/ML Engineering Intern (DAAD RISE 
+                Scholar) at BSH (Bosch Group). Currently exploring full-time opportunities in Software 
+                Engineering, Applied AI, and Machine Learning in the United States — let's connect!
               </p>
             </motion.div>
           </motion.div>

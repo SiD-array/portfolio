@@ -9,22 +9,22 @@ const Experience = () => {
     {
       id: 1,
       company: "BSH Home Appliances Group",
-      position: "Intern Pre-Development",
-      duration: "May 2026 – Present",
+      position: "AI/ML Engineering Intern (DAAD RISE Professional Scholar, Pre-Development)",
+      duration: "May 2026 – Oct 2026",
       location: "Berlin, Germany · On-site",
-      type: "Full-time",
-      description: "Selected as a DAAD RISE Professional Scholar to contribute to AI-driven feature development for embedded and backend systems within next-generation smart appliances.",
+      type: "Internship · 6 months",
+      description: "Selected as a DAAD RISE Professional Scholar to contribute to software engineering, machine learning, and AI-driven pre-development initiatives.",
       achievements: [
-        "Contributing to **AI-driven feature development** for embedded and backend systems",
-        "Working on **next-generation smart appliances** as a DAAD RISE Professional Scholar",
-        "Applying **data analysis and machine learning** to pre-development engineering challenges",
-        "Building production-oriented solutions at the intersection of **embedded systems and intelligent automation**"
+        "TDMS Automation Pipeline: Engineered a Python-based automation pipeline to process and consolidate large-scale industrial test measurement data, generating structured summaries and streamlining data analysis workflows",
+        "EdgeCV: Contributed to an edge-AI initiative for intelligent fabric recognition and automated laundry care recommendations, focusing on computer vision and resource-efficient machine learning for smart appliances",
+        "SensorLens: Designed and implemented an industrial telemetry analytics platform featuring multi-run sensor analysis, five correlation algorithms, and automated benchmarking of Random Forest, XGBoost, and LightGBM models (19/19 passing backend tests)",
+        "AI-Driven Detergent Dosage Prediction: Built an initial AI proof of concept for predicting detergent dosage from product label images, including dataset curation, preprocessing, and baseline model evaluation across 3,898 products"
       ],
-      technologies: ["Python", "Machine Learning", "Data Analysis", "Embedded Systems", "Backend Systems"],
+      technologies: ["Python", "FastAPI", "React", "TensorFlow", "Scikit-learn", "XGBoost", "LightGBM", "Pandas", "NumPy", "Computer Vision"],
       metrics: [
         { label: "Program", value: "DAAD RISE", improvement: "Professional Scholar" },
-        { label: "Location", value: "Berlin", improvement: "On-site · Full-time" },
-        { label: "Focus", value: "Pre-Dev", improvement: "Embedded & backend AI" }
+        { label: "Dataset Curated", value: "3,898", improvement: "Products evaluated" },
+        { label: "Backend Tests", value: "19/19", improvement: "SensorLens passing" }
       ],
       icon: FaGlobeAmericas,
       color: "neon-purple"
@@ -35,13 +35,13 @@ const Experience = () => {
       position: "Grader — CSCI-243: The Mechanics of Programming",
       duration: "Jan 2026 – Apr 2026",
       location: "Rochester, New York, United States · On-site",
-      type: "Part-time",
-      description: "Graded programming assignments focused on program structure, execution mechanics, and translation processes.",
+      type: "Part-time · 4 months",
+      description: "Graded and reviewed programming assignments for correctness, efficiency, and security, providing consistent, constructive feedback aligned with course standards.",
       achievements: [
-        "Graded assignments on **program structure, execution mechanics**, and translation processes",
-        "Reviewed code for **correctness, efficiency, and security** with constructive feedback",
-        "Supported course instruction by reinforcing **core programming fundamentals** and consistent grading standards",
-        "Evaluated student submissions across multiple programming paradigms and language concepts"
+        "Graded assignments on program structure, execution mechanics, and translation processes",
+        "Reviewed code for correctness, efficiency, and security with constructive feedback",
+        "Supported course instruction by reinforcing core programming fundamentals and consistent grading standards",
+        "Evaluated student submissions across multiple programming paradigms and systems concepts"
       ],
       technologies: ["Programming Fundamentals", "Code Review", "C", "Security Analysis"],
       metrics: [
@@ -58,18 +58,18 @@ const Experience = () => {
       position: "Machine Learning Intern",
       duration: "May 2021 – Jul 2021",
       location: "India · Remote",
-      type: "Internship",
+      type: "Internship · 3 months",
       description: "Improved machine learning model accuracy by 15% using algorithms such as Naïve Bayes, SVM, and Logistic Regression, outperforming baseline results.",
       achievements: [
-        "Improved ML model accuracy by **15%** using Naïve Bayes, SVM, and Logistic Regression, outperforming baseline results",
-        "Re-engineered preprocessing pipelines, reducing sparse features by **30%** and accelerating training time by **25%**",
-        "Designed a content-based movie recommendation system processing **5,000+ movies** with top-5 results in under **1 second**",
-        "Built interactive analytical dashboards cutting manual analysis time by **50%**"
+        "Improved ML model accuracy by 15% using Naïve Bayes, SVM, and Logistic Regression, outperforming baseline results",
+        "Re-engineered preprocessing pipelines, reducing sparse features by 30% and accelerating training time by 25% using Python, NumPy, and TensorFlow",
+        "Designed and deployed a content-based movie recommendation system processing 5,000+ records per query, returning personalized top-5 results in under 1 second",
+        "Built interactive analytical dashboards that cut manual analysis time by 50%"
       ],
       technologies: ["Python", "TensorFlow", "NumPy", "Scikit-learn", "Pandas", "Naïve Bayes", "SVM", "Logistic Regression"],
       metrics: [
         { label: "Accuracy Gain", value: "+15%", improvement: "vs baseline models" },
-        { label: "Movies Processed", value: "5,000+", improvement: "Content-based system" },
+        { label: "Records Processed", value: "5,000+", improvement: "Content-based system" },
         { label: "Query Speed", value: "<1 second", improvement: "Top-5 recommendations" },
         { label: "Training Speed", value: "+25%", improvement: "Pipeline optimization" }
       ],
@@ -328,10 +328,10 @@ const Experience = () => {
                 <span className="gradient-text">What's Next?</span>
               </h3>
               <p className="text-text-gray leading-relaxed max-w-2xl mx-auto">
-                I'm currently at BSH Home Appliances Group in Berlin as an Intern Pre-Development and DAAD RISE 
-                Professional Scholar, contributing to AI-driven features for embedded and backend systems. Alongside 
-                my MS at RIT, I'm continuing to ship production ML systems and research-driven projects in agentic 
-                AI, computer vision, and data engineering.
+                After completing my DAAD RISE internship at BSH Home Appliances Group in Berlin, I'm back at 
+                RIT pursuing my MS in Computer Science (graduating May 2027). I'm currently exploring full-time 
+                opportunities in Software Engineering, Applied AI, and Machine Learning in the United States 
+                while building practical ML, telemetry, and multi-agent AI systems.
               </p>
             </div>
           </motion.div>

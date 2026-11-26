@@ -5,15 +5,15 @@ import { FaGraduationCap, FaCode, FaRocket, FaBrain, FaUniversity, FaLaptopCode 
 const About = () => {
   const education = [
     {
-      year: "2024 - Present",
+      year: "Aug 2024 - May 2027",
       degree: "Master of Science in Computer Science",
       institution: "Rochester Institute of Technology (RIT)",
-      description: "Specializing in Machine Learning & Artificial Intelligence, Full-Stack Development, and Data Visualization",
+      description: "Specializing in Applied AI & Machine Learning, Cloud & Data Engineering, and Full-Stack Software Systems",
       icon: FaUniversity,
       color: "neon-cyan"
     },
     {
-      year: "2020 - 2024",
+      year: "Dec 2020 - Jun 2024",
       degree: "Bachelor of Technology in Computer Science & IT",
       institution: "IPS Academy, Indore",
       description: "Foundation in Computer Science with focus on algorithms, software development, and data structures",
@@ -24,20 +24,20 @@ const About = () => {
 
   const passions = [
     {
-      title: "Machine Learning & AI",
-      description: "Building scalable AI systems for biomarker discovery, embedded intelligence, computer vision, and real-time analytics",
+      title: "Applied AI & Machine Learning",
+      description: "Computer vision, predictive modeling, model evaluation, and lightweight ML architectures for practical systems",
       icon: FaBrain,
       color: "neon-cyan"
     },
     {
-      title: "Full-Stack Development",
-      description: "Creating end-to-end solutions with React, .NET, and modern frameworks",
+      title: "Software & Full-Stack Engineering",
+      description: "Building end-to-end applications with Python, Java, FastAPI, React, TypeScript, and REST APIs",
       icon: FaLaptopCode,
       color: "neon-purple"
     },
     {
-      title: "Big Data & Analytics",
-      description: "Processing millions of records with PostgreSQL, MongoDB, and functional programming",
+      title: "AI Automation & Cloud Data",
+      description: "LLM integrations, multi-agent workflows, AWS, telemetry analytics, and scalable data processing pipelines",
       icon: FaRocket,
       color: "neon-cyan"
     }
@@ -86,11 +86,10 @@ const About = () => {
             variants={itemVariants}
             className="text-xl text-text-gray max-w-3xl mx-auto leading-relaxed"
           >
-            MS Computer Science student at RIT specializing in Machine Learning & AI, and DAAD RISE 
-            Professional Scholar at BSH Hausgeräte GmbH (Bosch Group) in Berlin — working on embedded AI, 
-            data analytics, and intelligent features for consumer smart appliances. My journey from IPS 
-            Academy to RIT and Bosch has shaped expertise in scalable AI systems, cloud architecture, 
-            and full-stack engineering.
+            MS Computer Science graduate student at RIT ('27) and DAAD RISE Professional Scholar 
+            (Ex-BSH Home Appliances Group, Bosch Group) with experience in industrial data pipelines, 
+            sensor telemetry analytics, computer vision, and software automation. Currently exploring 
+            full-time opportunities in Software Engineering, Applied AI, and Machine Learning in the United States.
           </motion.p>
         </motion.div>
 

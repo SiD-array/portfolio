@@ -7,7 +7,7 @@ const Hero = () => {
   const [currentIndex, setCurrentIndex] = useState(0)
   const [isDeleting, setIsDeleting] = useState(false)
   
-  const fullText = "Hi, I'm Siddharth 👋 — DAAD RISE Scholar @ BSH (Bosch Group) | MS CS @ RIT | Building Scalable AI Systems."
+  const fullText = "Hi, I'm Siddharth 👋 — Software & Applied AI/ML Engineer | MS CS @ RIT '27 | Ex-BSH (Bosch Group)."
 
   useEffect(() => {
     const timeout = setTimeout(() => {
@@ -149,9 +149,9 @@ const Hero = () => {
           variants={itemVariants}
           className="text-lg md:text-xl text-text-gray mb-12 max-w-3xl mx-auto leading-relaxed"
         >
-          DAAD RISE Professional Scholar at BSH (Bosch Group), working on AI in embedded systems 
-          and intelligent consumer appliances. I build scalable AI systems across full-stack development, 
-          interpretable ML pipelines, multi-agent orchestration, and production-ready data workflows.
+          Computer Science graduate student at RIT ('27) and DAAD RISE Professional Scholar (Ex-BSH, Bosch Group). 
+          I build reliable software systems across applied AI, industrial telemetry analytics, computer vision, 
+          multi-agent workflows, and full-stack engineering.
         </motion.p>
 
         {/* CTA Buttons */}

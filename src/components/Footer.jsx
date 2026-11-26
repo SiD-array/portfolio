@@ -3,11 +3,11 @@ import { motion } from 'framer-motion'
 import { FaGithub, FaLinkedin, FaEnvelope, FaHeart, FaCode, FaRocket } from 'react-icons/fa'
 
 const TERMINAL_MESSAGES = [
-  "> Intern Pre-Development @ BSH Home Appliances Group, Berlin 🇩🇪",
-  "> Building AI-driven features for embedded & backend systems 🤖",
-  "> DAAD RISE Professional Scholar · MS CS @ RIT 🎓",
-  "> Shipping production ML projects with Python, React & LangGraph ⚡",
-  "> Open to connect — let's build something impactful 🚀"
+  "> MS Computer Science @ RIT '27 · Rochester, NY 🎓",
+  "> Ex-AI/ML Engineering Intern @ BSH (Bosch Group), Berlin 🇩🇪",
+  "> DAAD RISE Professional Scholar · Applied AI & ML 🤖",
+  "> Building SensorLens, computer vision & multi-agent systems ⚡",
+  "> Exploring US full-time SWE, Applied AI & ML roles 🚀"
 ]
 
 const TYPING_SPEED_MS = 55
@@ -139,9 +139,9 @@ const Footer = () => {
                 &lt;SB/&gt;
               </motion.div>
               <p className="text-text-gray leading-relaxed mb-6 max-w-md">
-                Intern Pre-Development @ BSH Home Appliances Group · MS CS @ RIT. 
-                Software & ML Engineer building scalable AI systems across 
-                embedded intelligence, agentic AI, and full-stack development.
+                MS CS @ RIT '27 · DAAD RISE Scholar · Ex-BSH (Bosch Group). 
+                Software & Applied AI/ML Engineer building reliable telemetry, 
+                computer vision, multi-agent, and full-stack systems.
               </p>
               
               {/* Social Links */}
@@ -207,11 +207,11 @@ const Footer = () => {
                 </p>
                 <p className="text-text-gray">
                   <span className="text-neon-purple">Location:</span><br />
-                  Berlin, Germany · MS @ RIT
+                  Rochester, NY · MS CS @ RIT '27
                 </p>
                 <p className="text-text-gray">
                   <span className="text-neon-cyan">Status:</span><br />
-                  Intern Pre-Development @ BSH, Berlin
+                  Open to US Full-Time Roles (SWE / AI / ML)
                 </p>
               </div>
             </motion.div>
